@@ -1,0 +1,6 @@
+# Core data handling
+pandas>=2.2.0
+numpy>=1.26.0
+
+# HTTP extraction of the source CSV
+requests>=2.31.0
